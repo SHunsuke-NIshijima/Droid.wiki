@@ -41,6 +41,15 @@ git checkout main
 git switch main
 ```
 
+### 他の作業者のブランチにチェックアウト
+```
+# リモートの最新情報を取得
+git fetch origin
+
+# リモートブランチをローカルにチェックアウト
+git checkout -b copilot/create-desktop-gui origin/copilot/create-desktop-gui
+```
+
 ### 変更の確認とコミット
 ```bash
 # 変更状態を確認
